@@ -330,4 +330,7 @@ html[lang="en"] .lp-form-es, html:not([lang="en"]) .lp-form-en { display: none; 
 }
 
 /* Título dentro de la tarjeta del formulario */
-.lp-form .lp-form-title { text-align: center; font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.15; margin: 0; padding: 18px 14px 4px; }
+.lp-form .lp-form-title { text-align: left; font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.15; margin: 0; padding: 18px 14px 4px; }
+
+/* La frase destacada del título del formulario no se parte entre líneas */
+.lp-form .lp-form-title em { display: inline-block; }
