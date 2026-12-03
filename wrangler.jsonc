@@ -1,0 +1,6 @@
+{
+  // Sitio estático en Cloudflare Workers: solo se publica la carpeta public/
+  "name": "trust-landing-hogar",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
