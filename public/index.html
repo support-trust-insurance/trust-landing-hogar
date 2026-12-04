@@ -16,7 +16,15 @@
   <link rel="preload" as="image" href="assets/img/services/home.jpg">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/landing.css">
-  <!-- Google Tag Manager: pegar aquí el fragmento del <head> que entrega GTM (los eventos ya se envían a window.dataLayer, ver js/landing.js) -->
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W4T87QDP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    // Evento de arranque de GTM: sin él no se activan los disparadores de página vista
+    dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
 </head>
 <body class="lp">
   <!-- Google Tag Manager (noscript): pegar aquí el fragmento del <body> -->
