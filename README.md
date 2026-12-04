@@ -20,6 +20,6 @@ Abrir http://localhost:5190 (inglés: `?lang=en`).
 ## Pendiente antes de la campaña
 
 - En cada formulario de GoHighLevel, redirigir a `/gracias-hogar` (`?lang=en` en el de inglés).
-- Google Tag Manager (`GTM-W4T87QDP`) ya está en `index.html` y `gracias-hogar.html`; falta configurar las etiquetas dentro de GTM.
+- Google Tag Manager (`GTM-W4T87QDP`) ya está al inicio del `<head>` de todas las páginas; falta configurar las etiquetas dentro de GTM.
 - Revisar la política de privacidad (hoy dice que no se usan herramientas de analítica).
 - Confirmar que los testimonios sean reales y tengan permiso de uso.
